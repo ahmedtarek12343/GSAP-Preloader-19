@@ -31,6 +31,14 @@ function App() {
       wordsClass: "line",
     });
 
+    const preloadImages = () => {
+      for (let i = 1; i <= 4; i++) {
+        const preload = new Image();
+        preload.src = `./image-${i}.png`;
+      }
+    };
+    preloadImages();
+
     function setImagetoFixed() {
       const rect = img.getBoundingClientRect();
 
